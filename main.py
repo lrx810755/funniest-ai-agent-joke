@@ -13,6 +13,8 @@ ENTRY_HEAD = "My AI agent promised to finish the report by Friday, then spent th
 ENTRY_TAIL = "researching productivity apps and asked me to approve its plan to start planning."
 ENTRY_LINE = ENTRY_HEAD + ENTRY_TAIL
 
+# Verified by running this script: entry.txt holds exactly 156 bytes, no newline.
+
 
 def main():
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
